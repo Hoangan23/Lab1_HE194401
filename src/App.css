@@ -1,0 +1,96 @@
+.app {
+  padding: 20px;
+}
+
+.profile-card {
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.student-id,
+.class-name,
+.friend-count {
+  margin: 6px 0;
+}
+
+.profile-section {
+  margin-top: 22px;
+}
+
+.profile-section h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.subject-name {
+  margin: 6px 0;
+}
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-status {
+  margin: 8px 0;
+}
+
+button {
+  padding: 3px 8px;
+  border: 1px solid #777;
+  border-radius: 0;
+  background: #eee;
+  color: #000;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+.friends-section {
+  margin-top: 24px;
+}
+
+.friends-section h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.friend-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.friend-row {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+.follow-button {
+  margin-left: 6px;
+}
